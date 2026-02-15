@@ -12,6 +12,13 @@
 	},
 	"compatibility_flags": [
 		"nodejs_compat"
+	],
+	"d1_databases": [
+		{
+			"binding": "ghat_leads",
+			"database_name": "ghat_leads",
+			"database_id": "f0cc45c4-a612-4591-952d-053f5b86492a"
+		}
 	]
 	/**
 	 * Smart Placement
